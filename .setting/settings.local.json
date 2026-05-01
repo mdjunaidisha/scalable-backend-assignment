@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node --check server.js)",
+      "Bash(node --check src/controllers/authController.js)",
+      "Bash(node --check src/controllers/taskController.js)",
+      "Bash(node --check src/controllers/adminController.js)",
+      "Bash(node --check src/services/authService.js)",
+      "Bash(node --check src/routes/v1/auth.js)",
+      "Bash(node --check src/routes/v1/tasks.js)",
+      "Bash(node --check src/routes/v1/admin.js)",
+      "Bash(node --check src/middleware/auth.js)",
+      "Bash(node --check src/middleware/errorHandler.js)"
+    ]
+  }
+}
